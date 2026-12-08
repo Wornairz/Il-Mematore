@@ -286,6 +286,9 @@ def merge(memefact: list[dict], memegen: list[dict], imgflip: list[dict], images
     manual_path = Path(__file__).with_name("manual_matches.yml")
     manual = yaml.safe_load(manual_path.read_text(encoding="utf-8")) if manual_path.exists() else {}
     manual = manual or {}
+    # Gli ID fissati a mano non devono finire a un altro template per via automatica.
+    reserved = {f"imgflip:{v}" for v in manual.values() if v}
+    taken |= reserved
 
     def find_match(t: dict) -> tuple[str | None, str, int | None]:
         if t["id"] in manual:
