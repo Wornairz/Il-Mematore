@@ -34,6 +34,8 @@ USER_AGENT = "IlMematore/0.1 (personal meme bot; template catalog builder)"
 MEMEFACT_REPO = "sergiogpinto/memefact-templates"
 MEMEGEN_TARBALL = "https://codeload.github.com/jacebrowning/memegen/tar.gz/refs/heads/main"
 IMGFLIP_API = "https://api.imgflip.com/get_memes"
+IMAGE_MATCH = 8  # distanza massima tra hash percettivi per dire "stessa immagine"
+IMAGE_CONFIRM = 20  # distanza massima per confermare un abbinamento trovato per nome
 IMAGE_EXTS = (".jpg", ".jpeg", ".png", ".gif", ".webp")
 
 session = requests.Session()
@@ -275,35 +277,50 @@ def merge(memefact: list[dict], memegen: list[dict], imgflip: list[dict], images
     taken: set[str] = set()
     matches: list[dict] = []
 
-    def find_match(t: dict) -> tuple[str | None, str]:
+    def nearest(h) -> tuple[str | None, int | None]:
+        if h is None:
+            return None, None
+        best = min((k for k in hashes if k not in taken), key=lambda k: h - hashes[k], default=None)
+        return (best, int(h - hashes[best])) if best else (None, None)
+
+    def find_match(t: dict) -> tuple[str | None, str, int | None]:
+        h = _image_hashes({"x": t["image"]}).get("x") if t["image"] and hashes else None
         candidates = [t["name"], t["id"], *t["keywords"]]
         for c in candidates:
             key = by_name.get(norm(c))
             if key and key.startswith("imgflip:") and key not in taken:
-                return key, "nome"
-        if t["image"] and hashes:
-            h = _image_hashes({"x": t["image"]}).get("x")
-            if h is not None:
-                best = min((k for k in hashes if k not in taken), key=lambda k: h - hashes[k], default=None)
-                if best is not None and h - hashes[best] <= 8:
-                    return best, f"immagine (distanza {h - hashes[best]})"
+                d = int(h - hashes[key]) if h is not None and key in hashes else None
+                return key, "nome", d
+        best, dist = nearest(h)
+        if best is not None and dist <= IMAGE_MATCH:
+            return best, "immagine", dist
+        # Nome contenuto nell'altro (es. "Hotline Bling" in "Drake Hotline Bling"): accettato solo
+        # se anche le immagini si somigliano, perché parole chiave generiche come "Star Wars"
+        # o "Family Guy" agganciano template sbagliati.
         for c in candidates:
             nc = norm(c)
             if len(nc) < 8:
                 continue
             for k in imgflip_keys:
-                if k not in taken and nc in norm(catalog[k]["name"]):
-                    return k, f"nome contenuto ({c})"
-        return None, ""
+                if k in taken or nc not in norm(catalog[k]["name"]):
+                    continue
+                if h is not None and k in hashes and h - hashes[k] <= IMAGE_CONFIRM:
+                    return k, f"nome contenuto ({c})", int(h - hashes[k])
+        return None, "non abbinato", dist if best else None, best
 
     for t in memegen:
-        key, method = find_match(t)
+        key, method, dist, *rest = find_match(t)
         if key:
             taken.add(key)
             e = catalog[key]
             matches.append({"memegen_id": t["id"], "memegen_name": t["name"], "imgflip_key": key,
-                            "imgflip_name": e["name"], "method": method})
+                            "imgflip_name": e["name"], "method": method, "distance": dist})
         else:
+            candidate = rest[0] if rest else None
+            matches.append({"memegen_id": t["id"], "memegen_name": t["name"],
+                            "imgflip_key": f"(più simile: {candidate})" if candidate else "",
+                            "imgflip_name": catalog[candidate]["name"] if candidate else "",
+                            "method": method, "distance": dist})
             e = entry_for(f"memegen:{t['id']}", t["name"])
         e["memegen"] = t
         if t["source"] and "knowyourmeme.com" in t["source"]:
@@ -329,7 +346,8 @@ def merge(memefact: list[dict], memegen: list[dict], imgflip: list[dict], images
         e["has_text_boxes"] = bool(e.get("memegen", {}).get("text"))
         e["has_description"] = bool((e.get("memefact") or {}).get("about") or (e.get("memefact") or {}).get("description"))
 
-    log(f"[unione] memegen abbinati a template Imgflip: {len(matches)}/{len(memegen)}")
+    n = sum(1 for m in matches if m["method"] != "non abbinato")
+    log(f"[unione] memegen abbinati a template Imgflip: {n}/{len(memegen)}")
     return sorted(catalog.values(), key=lambda e: e["name"].lower()), matches
 
 
@@ -406,7 +424,7 @@ def main() -> int:
     catalog, matches = merge(memefact, memegen, imgflip, images)
     review = args.data_dir / "memegen_matches.csv"
     with review.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["memegen_id", "memegen_name", "imgflip_key", "imgflip_name", "method"])
+        w = csv.DictWriter(f, fieldnames=["memegen_id", "memegen_name", "imgflip_key", "imgflip_name", "method", "distance"])
         w.writeheader()
         w.writerows(matches)
     stats = summary(catalog)
