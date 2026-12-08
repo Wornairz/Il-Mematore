@@ -356,7 +356,7 @@ def merge(memefact: list[dict], memegen: list[dict], imgflip: list[dict], images
         e["has_text_boxes"] = bool(e.get("memegen", {}).get("text"))
         e["has_description"] = bool((e.get("memefact") or {}).get("about") or (e.get("memefact") or {}).get("description"))
 
-    n = sum(1 for m in matches if m["method"] != "non abbinato")
+    n = sum(1 for m in matches if m["imgflip_key"].startswith("imgflip:"))
     log(f"[unione] memegen abbinati a template Imgflip: {n}/{len(memegen)}")
     return sorted(catalog.values(), key=lambda e: e["name"].lower()), matches
 
