@@ -283,7 +283,17 @@ def merge(memefact: list[dict], memegen: list[dict], imgflip: list[dict], images
         best = min((k for k in hashes if k not in taken), key=lambda k: h - hashes[k], default=None)
         return (best, int(h - hashes[best])) if best else (None, None)
 
+    manual_path = Path(__file__).with_name("manual_matches.yml")
+    manual = yaml.safe_load(manual_path.read_text(encoding="utf-8")) if manual_path.exists() else {}
+    manual = manual or {}
+
     def find_match(t: dict) -> tuple[str | None, str, int | None]:
+        if t["id"] in manual:
+            key = f"imgflip:{manual[t['id']]}" if manual[t["id"]] else None
+            if key and key not in catalog:
+                log(f"[unione] manual_matches: {t['id']} -> {key} non esiste tra i template scaricati")
+                key = None
+            return key, "a mano", None
         h = _image_hashes({"x": t["image"]}).get("x") if t["image"] and hashes else None
         candidates = [t["name"], t["id"], *t["keywords"]]
         for c in candidates:

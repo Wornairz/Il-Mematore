@@ -1,0 +1,7 @@
+# Abbinamenti memegen -> Imgflip fissati a mano.
+# Hanno la precedenza su quelli automatici (nome e somiglianza dell'immagine).
+# Valore: ID del template Imgflip, oppure null per dire "nessun abbinamento".
+drake: "181913649"   # Drake Hotline Bling
+gone: "766986"       # Aaaaand Its Gone
+money: "176908"      # Shut Up And Take My Money Fry
+gears: "356615"      # Peter Griffin News
