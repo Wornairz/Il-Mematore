@@ -1,0 +1,49 @@
+# Italian test requests, written the way someone would ask a friend.
+# `expect` lists every template that would be a good answer (any of them counts).
+# kind: name = names the meme, describe = describes the image, usage = describes the situation, vague = loose/odd.
+- {q: "il meme di drake", kind: name, expect: [drake-yes-no]}
+- {q: "quello con il cane che dice wow much amaze", kind: describe, expect: [doge, multi-doge]}
+- {q: "il tizio che guarda un'altra ragazza mentre la fidanzata lo fulmina", kind: describe, expect: [distracted-boyfriend]}
+- {q: "quando una cosa va a fuoco ma tu fai finta di niente", kind: usage, expect: [this-is-fine]}
+- {q: "preferisco una cosa all'altra, schifo la prima e la seconda mi piace", kind: usage, expect: [drake-yes-no, tuxedo-winnie-the-pooh]}
+- {q: "il gatto che viene urlato addosso da due donne a cena", kind: describe, expect: [woman-yelling-at-cat]}
+- {q: "il bambino con la faccia da pugno chiuso che ce l'ha fatta", kind: missing, expect: []}
+- {q: "pikachu a bocca aperta sorpreso", kind: describe, expect: [surprised-pikachu]}
+- {q: "il tipo che sorride ma dentro soffre, vecchietto con la barba", kind: describe, expect: [hide-the-pain-harold]}
+- {q: "il meme del cervello che si espande, idee sempre più assurde", kind: usage, expect: [expanding-brain]}
+- {q: "non si può semplicemente entrare a Mordor", kind: name, expect: [one-does-not-simply]}
+- {q: "gatto grigio con la faccia sempre incazzata", kind: describe, expect: [grumpy-cat, grumpy-cat-does-not-believe, grumpy-cat-sky]}
+- {q: "quando sei sicuro che sia tutto sotto controllo e invece no", kind: vague, expect: [this-is-fine, roll-safe-think-about-it, panik-kalm-panik]}
+- {q: "due pulsanti e uno che suda perché non sa quale scegliere", kind: describe, expect: [two-buttons]}
+- {q: "panico, calma, panico", kind: name, expect: [panik-kalm-panik]}
+- {q: "spiderman che indica un altro spiderman", kind: describe, expect: [spiderman-pointing-at-spiderman]}
+- {q: "il tizio che si tocca la tempia perché ha avuto un'idea geniale", kind: describe, expect: [roll-safe-think-about-it]}
+- {q: "prezzi alle stelle, quando una cosa fa un sacco di soldi", kind: usage, expect: [stonks, shut-up-and-take-my-money, money-money]}
+- {q: "la bimba che sorride davanti alla casa che brucia", kind: describe, expect: [disaster-girl]}
+- {q: "quando qualcuno è stato scoperto e non lo sa ancora", kind: vague, expect: [here-it-comes, they-dont-know, sealed-fate]}
+- {q: "il tipo con il microfono che si becca applausi mentre sbaglia tutto", kind: vague, expect: [get-better-material, see-nobody-cares]}
+- {q: "dimmi cosa ne pensi, sono pronto a cambiare idea, cartello sul tavolo", kind: describe, expect: [change-my-mind]}
+- {q: "spongebob che deride con la voce a pollo", kind: describe, expect: [mocking-spongebob]}
+- {q: "mi dispiace ma non ci credo proprio", kind: usage, expect: [grumpy-cat-does-not-believe, skeptical-snake, jon-stewart-skeptical, not-okay-rage-face, philosoraptor]}
+- {q: "il tizio dell'allarme che dice è una trappola", kind: name, expect: [its-a-trap]}
+- {q: "quando aspetti qualcuno da troppo tempo", kind: usage, expect: [waiting-skeleton]}
+- {q: "chi vincerebbe tra queste due cose", kind: usage, expect: [who-would-win]}
+- {q: "lo scimmione che dà una pacca sul tetto della macchina, questa fa per te", kind: describe, expect: [car-salesman-slaps-roof-of-car]}
+- {q: "i due mani che si stringono con muscoli in primo piano, siamo d'accordo", kind: describe, expect: [epic-handshake]}
+- {q: "quando sei troppo stanco per tutto e vuoi solo dormire", kind: vague, expect: [sleeping-shaq, depressed-cat, sad-cat, depression-dog]}
+- {q: "il cattivo con il mignolo vicino alla bocca che sta tramando", kind: describe, expect: [dr-evil, dr-evil-laser, evil-plotting-raccoon, grus-plan]}
+- {q: "il tipo di Breaking Bad, non siamo uguali", kind: name, expect: [gus-fring-we-are-not-the-same]}
+- {q: "il gatto con la cravatta che dice che ho un'attività", kind: describe, expect: [business-cat]}
+- {q: "il piano di Gru in quattro scene che finisce male", kind: describe, expect: [grus-plan]}
+- {q: "quando fai una cosa e non te ne frega niente di essere giudicato", kind: vague, expect: [i-immediately-regret-this-decision, yall-got-any-more-of-that, doge, mr-krabs-blur]}
+- {q: "il tipo che indica una piccionata e chiede se è una farfalla", kind: describe, expect: [is-this-a-pigeon]}
+- {q: "il pinguino imbarazzato nei rapporti sociali", kind: describe, expect: [socially-awkward-penguin, socially-awesome-awkward-penguin, socially-awkward-awesome-penguin]}
+- {q: "ma è sempre stato così, due astronauti con la pistola", kind: name, expect: [always-has-been]}
+- {q: "quando un amico ti chiede qualcosa di assurdo e tu pensi a cosa potrebbe andare storto", kind: vague, expect: [i-should-not-have-said-that, probably-not-a-good-idea, i-immediately-regret-this-decision]}
+- {q: "il cane Cheems", kind: name, expect: [cheems, buff-doge-vs-cheems]}
+- {q: "faccia sconvolta di Peter Griffin", kind: describe, expect: [shocked-peter-griffin]}
+- {q: "comparare le vecchie generazioni con le nuove, il cane muscoloso e il cane debole", kind: usage, expect: [buff-doge-vs-cheems]}
+- {q: "il ragazzo che spiega di nascosto a un amico sull'autobus", kind: vague, expect: [two-guys-on-a-bus]}
+# kind: missing -> the dataset has no good answer; the search should not claim a confident match.
+- {q: "il bambino sulla spiaggia col pugno chiuso e la sabbia in mano", kind: missing, expect: []}
+- {q: "il meme di Pepe la rana triste", kind: missing, expect: []}
