@@ -45,6 +45,10 @@ Il server HTTP non ha autenticazione: per ora va usato solo in locale.
 - `get_template(slug)`: i dettagli di un template e la sua immagine.
 - `render_meme(slug, layout, texts)`: scrive i testi e restituisce l'immagine. Se un testo non ci sta, l'errore dice quanto può essere lungo. Dei template GIF usa solo il primo fotogramma.
 
+## Frasi in italiano
+
+Il dataset è in inglese, le richieste no. `mematore/rag/phrases_it.txt` aggiunge a ogni meme qualche frase in italiano: chi o cosa si vede e quando si usa. Un meme aggiunto al dataset si trova anche senza, ma conviene scriverne la riga; `eval.rag.run` elenca quelli che mancano.
+
 ## Test
 
 ```bash
@@ -52,4 +56,4 @@ pytest                         # veloci, senza modello
 python -m eval.rag.run -v      # quanto spesso la ricerca trova il meme giusto
 ```
 
-L'indice si ricostruisce da solo quando cambiano i testi del dataset (cache in `.cache/`).
+L'indice si ricostruisce da solo quando cambiano i testi (cache in `.cache/`).

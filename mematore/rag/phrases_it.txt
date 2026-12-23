@@ -1,0 +1,433 @@
+# How people would ask for each meme in Italian: who or what is in it, and when they would use it.
+# One template per line, "slug: phrase; phrase; phrase". They only feed the search index, nothing else shows them.
+0-days-without: cartello giorni senza incidenti azzerato; è successo di nuovo, si riparte da zero; non riusciamo a stare un giorno senza fare casino
+a-train-hitting-a-school-bus: treno che travolge lo scuolabus; pensavo di essere al sicuro e poi mi arriva la mazzata; i miei piani distrutti dalla realtà
+absolute-cinema: Martin Scorsese con le mani alzate; questo è vero cinema; un capolavoro assoluto, applausi
+actual-advice-mallard: papera verde che dà consigli utili; un buon consiglio pratico per la vita; anatra dei consigli seri
+advice-dog: cucciolo su sfondo arcobaleno che dà consigli; un consiglio semplice da amico; il primo meme dei consigli
+advice-doge: shiba inu su sfondo colorato che consiglia; consiglio in stile doge
+advice-peeta: Peeta di Hunger Games; consigli dolci e positivi; il bravo ragazzo che ti incoraggia
+advice-yoda: Yoda che dà consigli su sfondo verde; saggezza detta con le parole invertite; consiglio da maestro jedi
+afraid-to-ask-andy: Andy Dwyer di Parks and Recreation, Chris Pratt; non l'ho capito e ormai è tardi per chiederlo; mi vergogno a fare questa domanda
+agnes-harkness-winking: Agatha di WandaVision che fa l'occhiolino; occhiolino esagerato, ci siamo capiti; far finta di niente ma con malizia
+aj-styles-and-undertaker: wrestler che ride e Undertaker dietro di lui; ridi tranquillo mentre la minaccia è alle tue spalle; non sa cosa sta per capitargli
+alarm-clock: sveglia sul comodino; doversi alzare presto la mattina; che ore sono, è tardissimo
+albert-einstein: Einstein con i capelli bianchi; frase intelligente attribuita a un genio; citazione finta di uno scienziato
+all-your-base-are-belong-to-us: vecchio videogioco Zero Wing tradotto male; inglese sgrammaticato del cattivo; tutte le vostre basi ci appartengono
+always-has-been: astronauta che punta la pistola all'altro nello spazio; aspetta, quindi è sempre stato così?; scoprire una verità che era ovvia da sempre
+american-chopper-argument: padre e figlio che litigano e lanciano la sedia; discussione furiosa a botta e risposta; litigio in officina tra baffoni
+an-older-code-sir-but-it-checks-out: ufficiale dell'Impero in Star Wars; è un codice vecchio ma funziona ancora; roba antiquata però valida
+anakin-padme-4-panel: Anakin e Padme nel prato; vero che lo fai per bene? vero?; lei sorride e poi si preoccupa perché lui non risponde
+ancient-aliens: il tizio degli alieni con i capelli sparati, Giorgio Tsoukalos; spiegare tutto con gli alieni; non dico che siano stati gli alieni, però
+and-its-gone: banchiere di South Park; e sono spariti, i soldi non ci sono più; lo stipendio che svanisce appena arriva
+and-just-like-that: Forrest Gump; e così, all'improvviso, è finita; cambiamento da un momento all'altro
+angry-birds-pig: maialino verde di Angry Birds; il cattivo un po' tonto; maiale sorpreso
+angry-dumbledore: Silente arrabbiato di Harry Potter; il preside che ti sgrida; ma cosa hai combinato
+angry-koala: koala bagnato e furioso; animale tenero che si incazza; koala che urla
+anime-girl-hiding-from-terminator: ragazza anime nascosta dietro la scrivania da Terminator; nascondersi da qualcuno che ti cerca; evitare il capo o le responsabilità
+anti-joke-chicken: gallina delle battute non battute; freddura che finisce in modo serio; barzelletta senza la parte che fa ridere
+archer-sterling: Archer, la spia dei cartoni; risposta sarcastica e secca; agente segreto cinico
+are-you-two-friends: siete amici voi due? no e sì; uno pensa che siamo amici e l'altro no; amicizia non corrisposta
+art-student-owl: gufo con la sigaretta; studente d'arte pretenzioso; fare l'artista incompreso
+arthur-fist: pugno chiuso di Arthur; trattenere la rabbia; sono nervoso ma non dico niente
+at-least-you-tried: cucciolo che consola l'altro con una pacca; premio di consolazione; è andata male, pazienza, bravo lo stesso
+austin-powers-honestly: Austin Powers in vestaglia blu; ma sinceramente, chi lo fa?; esasperato da un'assurdità
+aw-yeah-rage-face: faccina aw yeah soddisfatta; piccola vittoria quotidiana; oh sì, è andata bene
+awkward-moment-seal: foca imbarazzata; quel momento in cui vorresti sparire; figuraccia, situazione di disagio
+baby-insanity-wolf: lupacchiotto che ulula tra i fiori; tenero ma con pensieri cattivi; cucciolo di lupo psicopatico
+baby-youve-got-a-stew-going: Carl Weathers in Arrested Development con l'osso; con gli avanzi ci esce uno stufato; arrangiarsi con quello che c'è
+back-in-my-day: nonno brontolone col dito alzato; quando ero giovane io; vecchio che si lamenta del presente
+bad-advice-cat: gatto che dà pessimi consigli; suggerimento sbagliatissimo; fallo, che può succedere
+bad-joke-eel: murena delle battute squallide; gioco di parole terribile; freddura pessima di cui vado fiero
+bad-luck-bear: orso seduto al tavolo da picnic; che sfiga, capitano tutte a me; giornata sfortunata
+barbosa-and-sparrow: Barbossa e Jack Sparrow faccia a faccia; botta e risposta tra pirati; confronto a muso duro
+barney-stinson-win: Barney di How I Met Your Mother con i pollici in su; ho vinto, alla grande; sono un grande
+batman-and-superman: Superman con la tazza che parla con Batman; dialogo tra uno solare e uno cupo; supereroi a colloquio
+batman-slapping-robin: schiaffo di Batman; far tacere chi dice sciocchezze; sberla a chi ripete la solita frase
+bear-grylls: Bear Grylls tra la neve; bere la propria pipì per sopravvivere; soluzione estrema a un problema piccolo
+bell-curve: curva di distribuzione del QI; il principiante e l'esperto fanno la stessa cosa, quello in mezzo si complica la vita; il tizio incappucciato e lo stupido d'accordo
+bender: Bender il robot di Futurama; me lo faccio da solo, con blackjack e squillo; allora me ne vado e mi organizzo per conto mio
+bernie-i-am-once-again-asking: Bernie Sanders col giaccone; ve lo chiedo di nuovo per favore; supplicare un favore
+big-bird-and-snuffy: Big Bird e Snuffy di Sesame Street; dialogo tra un ottimista e un perplesso; pupazzo giallo e mammut marrone
+big-bird: uccellone giallo di Sesame Street; dire un'ingenuità; pupazzo gigante giallo
+big-ego-man: uomo accanto a un tamburo enorme; si crede chissà chi; ego smisurato
+bike-fall: ciclista che si mette il bastone tra le ruote da solo; mi rovino da solo e poi do la colpa agli altri; autosabotaggio in bicicletta
+bill-murray-golf: Bill Murray sul campo da golf; saluto rilassato; prendersela comoda
+bill-nye: Bill Nye lo scienziato con il papillon; mi scoppia la testa per la scienza; reazione a un'ignoranza scientifica
+bird-box: Sandra Bullock bendata in barca; non voglio vedere; andare avanti facendo finta di non vedere il problema
+blank-nut-button: mano che schiaccia il pulsante blu; non resisto, devo premere subito; reagire all'istante a qualcosa che ti piace
+blue-futurama-fry: Fry di Futurama versione blu; sguardo sospettoso; non mi convince
+boardroom-meeting-suggestion: riunione aziendale dove buttano uno dalla finestra; il capo chiede idee e punisce chi dice la verità; proporre una cosa sensata e venire cacciato
+bongo-cat: gattino bianco che suona i bonghi; battere le zampe a ritmo; gatto che fa musica
+bonobo-lyfe: scimmie che ridono insieme; ridere con un amico di una cosa che capite solo voi; due bonobo
+bothered-bond: James Bond infastidito, Daniel Craig; mi stai dando fastidio; sguardo seccato
+brian-griffin: Brian il cane dei Griffin; commento ironico; cane bianco parlante
+bubbles-trailer-park: Bubbles di Trailer Park Boys con gli occhialoni; tipo strambo e ingenuo; uomo con lenti spessissime
+buff-doge-vs-cheems: cane palestrato contro cagnolino triste; una volta eravamo forti, oggi siamo delle mezze calzette; confronto tra ieri e oggi
+bugs-bunny-communist: Bugs Bunny con la bandiera sovietica; il nostro, non il tuo; tutto è di tutti, compagno
+burn-kitty: Grumpy Cat davanti alla casa in fiamme; gatto contento del disastro; bruci tutto
+business-cat: gatto in giacca e cravatta; gatto manager in ufficio; riunione aziendale ma da gatto
+but-thats-none-of-my-business: Kermit la rana che beve il tè; ma non sono affari miei; frecciatina e poi faccio finta di niente
+captain-america-elevator-fight-dad-joke: Capitan America in ascensore; battuta da papà prima della rissa; freddura in ascensore
+captain-hindsight: Capitan Senno di Poi di South Park; col senno di poi siamo tutti bravi; dire cosa si doveva fare quando ormai è tardi
+car-salesman-slaps-roof-of-car: venditore che dà una pacca sul tetto dell'auto; qui dentro ci sta un sacco di roba; vendere qualcosa esagerando
+castaway-fire: Tom Hanks in Cast Away; ho acceso il fuoco!; trionfo dopo mille tentativi
+ceiling-cat: gatto affacciato dal soffitto; il gatto ti osserva dall'alto; qualcuno ti sta spiando di nascosto
+cereal-guy-spitting: faccina che sputa i cereali; sputare la colazione per lo shock; notizia assurda mentre mangi
+chainsaw-bear: orso polare con la motosega; già era pericoloso, adesso pure armato; esagerare
+challenge-accepted: faccina con il sorrisetto e le braccia conserte; accetto la sfida; mi hai provocato, adesso lo faccio
+change-my-mind: uomo al tavolino con il cartello, Steven Crowder; opinione impopolare, provate a farmi cambiare idea; convincimi del contrario
+charlie-conspiracy: Charlie di It's Always Sunny con la lavagna e i fili rossi; spiegare una teoria complicatissima da pazzo; collegare tutti gli indizi
+cheems: cagnolino Cheems; cane triste che parla con la m; povero cagnolino timido
+chemistry-cat: gatto chimico; battuta sulla tavola periodica; gatto professore con la lavagna
+chester-the-cat: gatto rosso seduto sul letto a gambe aperte; vita da gatto; relax totale
+chill-out-lemur: lemure con la mano alzata; calmati, stai tranquillo; prendila con filosofia
+chuck-norris: Chuck Norris col cappello; battute su quanto è forte; Chuck Norris non fa le flessioni, spinge giù la terra
+city-bear: orso in città; ospite inatteso; animale selvatico tra le macchine
+clown-applying-makeup: uomo che si trucca da pagliaccio; mi sto rendendo ridicolo da solo un passo alla volta; illudersi e fare la figura del clown
+cmon-do-something: omino col bastone che punzecchia; dai, fai qualcosa; aspettare che qualcosa si muova
+comic-book-guy: l'uomo dei fumetti dei Simpson; peggior episodio di sempre; critico pignolo da internet
+computer-horse: persona con la maschera da cavallo al computer; gente strana su internet; cavallo che scrive al pc
+condescending-goku: Goku che ti guarda dall'alto in basso; ma davvero?, detto con sufficienza; Dragon Ball versione Willy Wonka
+confession-bear: orso triste che confessa; devo ammettere una cosa di cui mi vergogno; segreto imbarazzante
+confused-gandalf: Gandalf perplesso; non riconosco questo posto; sono sempre più confuso
+confused-lebowski: il Drugo, il grande Lebowski; ma che stai dicendo, amico; non ci capisco niente
+conspiracy-keanu: Keanu Reeves in Bill e Ted sconvolto; e se fosse il contrario?; pensiero da sballati alle tre di notte
+consuela: Consuela la donna delle pulizie dei Griffin; no no no; rifiutare con accento spagnolo
+cool-cat-stroll: gatto che cammina su due zampe; camminata da figo; me la tiro dopo un successo
+courage-wolf: lupo del coraggio; buttati e non avere paura; motivazione aggressiva
+craig-south-park: Craig di South Park; non me ne importa nulla; sguardo impassibile
+crazy-dawg: cane con gli occhi spiritati; impazzire per una sciocchezza; cane fuori di testa nella neve
+creepy-condescending-wonka: Willy Wonka con Gene Wilder; ah, sei un esperto? raccontami ancora; prendere in giro con finta curiosità
+crosseyed-goku: Goku con gli occhi storti che urla; eccitazione da scemo; Dragon Ball faccia buffa
+crying-because-of-cute: faccina che piange per la tenerezza; troppo carino, mi commuovo; è dolcissimo
+cute-cat: gattino arancione in piedi; ti prego, guarda che occhioni; gattino tenero
+cute-puppies: due cuccioli di husky che si baciano; tenerezza tra amici; cagnolini affettuosi
+darth-maul: Darth Maul con la faccia rossa; cattivo di Star Wars con le corna; minaccia teatrale
+deadpool-pick-up-lines: Deadpool con le spade; frase per rimorchiare sfacciata; battuta spavalda
+deadpool-surprised: Deadpool con le mani sulla faccia; oddio non ci credo; shock esagerato
+depressed-cat: gatto depresso; che tristezza la vita; giù di morale
+depression-dog: cane depresso; tutto va male; tristezza per le cose di ogni giorno
+derp: faccina derp con gli occhi storti; che scemo che sono; momento di stupidità
+determined-guy-rage-face: faccina determinata; ce la farò a tutti i costi; decisione presa
+dexter: Dexter del laboratorio; piccolo genio in camice; ho un piano scientifico
+disaster-girl: bambina che sorride mentre brucia la casa; sono stata io e me la rido; combinare un disastro apposta
+distracted-boyfriend: ragazzo che si gira a guardare un'altra; tradire quello che hai per la novità; tentazione mentre sei impegnato
+doge: shiba inu con le scritte colorate; molto wow, tanto bello; cane doge
+domino-effect: fila di domino dal piccolo al gigante; da una cosa minuscola nasce un evento enorme; causa ed effetto
+doug: Doug il cartone anni novanta; saluto impacciato; ragazzino col gilet verde
+downcast-dark-souls: cavaliere di Dark Souls seduto e sconfitto; ho perso un'altra volta; stanco e senza speranza
+downvoting-roman: imperatore romano col pollice in giù, il Gladiatore; bocciato; condanno questa cosa
+dr-evil-laser: Dottor Male che fa le virgolette con le dita; un "laser"; cosiddetto, tra virgolette
+dr-evil: Dottor Male di Austin Powers col mignolo; un milione di dollari; piano malvagio ridicolo
+drake-yes-no: Drake che rifiuta e poi approva; questo no, quello sì; preferire un'alternativa
+epic-handshake: Schwarzenegger e Carl Weathers in Predator, stretta di mano tra braccia muscolose; due gruppi diversi uniti dalla stessa cosa; su questo siamo tutti d'accordo
+everything-the-light-touches: Mufasa e Simba sulla rupe, il Re Leone; tutto ciò che è illuminato dal sole è nostro; e quel posto là in ombra? non ci devi andare mai
+evil-cows: mucche davanti all'incendio; non siamo state noi; colpevoli e senza rimorsi
+evil-kermit: Kermit contro Kermit col cappuccio nero; la mia parte cattiva mi tenta; so che non dovrei ma lo faccio lo stesso
+evil-otter: lontra che si sfrega le zampe; piano malefico; sto tramando
+evil-plotting-raccoon: procione che si strofina le mani; sto architettando qualcosa; complotto da furbetto
+excited-cat: gattino a bocca aperta entusiasta; che bello, non vedo l'ora; felicissimo per poco
+excited-minions: Minions che esultano; evviva; gialli e felici
+expanding-brain: cervello che si illumina a ogni livello; dal ragionamento normale a quello da galassia; classifica di idee sempre più geniali e stupide
+eye-of-sauron: Sauron, il Signore degli Anelli; ti vede ovunque; mia madre o il capo che controlla tutto
+face-you-make: Robert Downey Jr che alza gli occhi al cielo; la faccia che fai quando senti una cavolata; insofferenza, braccia conserte
+facepalm: Picard con la mano sulla faccia; non ci posso credere quanto sei scemo; vergogna per gli altri
+fat-cat: gatto ciccione in salopette; ho mangiato troppo; pigrizia e pancia piena
+fear-and-loathing-cat: gatto con cappello e occhiali fuori dal finestrino; viaggio folle in macchina; paura e delirio a Las Vegas
+finding-neverland: Johnny Depp che consola il bambino sulla panchina; bambino che piange; dare una risposta dolce a chi soffre
+finn-the-human: Finn di Adventure Time che urla; entusiasmo urlato; ragazzino col cappello bianco
+first-try: Buzz Lightyear, buona la prima; ci sono riuscito al primo colpo; mentire su quanti tentativi ci sono voluti
+flex-tape: Phil Swift con il nastro adesivo sulla perdita d'acqua; mettere una pezza a un problema enorme; rattoppo provvisorio
+forever-alone-happy: faccina forever alone contenta; da solo ma felice; single con una gioia inaspettata
+foul-bachelor-frog: rana dello scapolo sporcaccione; vivere da solo nel disordine; annuso la maglietta e la rimetto
+foul-bachelorette-frog: rana su sfondo rosa, la single trasandata; ragazza che vive da sola senza vergogna; non mi depilo tanto è inverno
+frustrated-boromir: Boromir che si tocca la fronte; siete degli idioti; frustrato dal comportamento altrui
+futurama-fry: Fry di Futurama che strizza gli occhi; non so se è così o cosà; dubbio, ci fa o ci è?
+gasp-rage-face: faccina con la mano sulla bocca; oh no, scoperta terribile; sussulto
+genie-lamp: genio della lampada, Aladdin; poteri cosmici immensi in uno spazio minuscolo; tanto potenziale sprecato in un posto piccolo
+genie-rules: il genio che spiega le regole dei desideri; ci sono quattro regole; desiderio vietato
+george-washington: George Washington ritratto; citazione storica inventata; padre fondatore
+get-better-material: corvo comico fischiato dal pubblico; battuta che non fa ridere nessuno; cambia repertorio
+gollum: Gollum, il mio tesoro; ossessionato da una cosa; lo vogliamo, ci serve
+good-fellas-hilarious: Quei bravi ragazzi che ridono, Ray Liotta; risata fragorosa; ma che ridere, tra gangster
+good-guy-pizza-rolls: panzerottini nel piatto; piccolo gesto gentile; spuntino
+good-guy-socially-awkward-penguin: pinguino imbarazzato e Good Guy Greg; figuraccia ma l'altro è gentile; ti salvano dall'imbarazzo
+grandma-finds-the-internet: nonna che scopre internet; anziana davanti al portatile; non capire la tecnologia
+grant-gustin-over-grave: Flash che fa il segno di vittoria sulla tomba, Oliver Queen; finalmente è morto; festeggiare la fine di qualcosa
+grim-reaper-knocking-door: la morte che bussa alle porte; il prossimo sei tu; ne ha già fatti fuori tanti e adesso tocca a un altro
+grumpy-cat-does-not-believe: Grumpy Cat che non crede nelle fate, Peter Pan; io non ci credo; stroncare una cosa magica
+grumpy-cat-sky: Grumpy Cat nel cielo nuvoloso; lamentarsi del bel tempo; gatto scontroso tra le nuvole
+grumpy-cat: gatto imbronciato; no e basta; di malumore, odio tutto
+grumpy-toad: rospo imbronciato; brontolare per niente; rana scocciata
+grus-plan: Gru di Cattivissimo Me con la lavagna; il piano sembrava perfetto e poi ti accorgi dell'errore; piano che si ritorce contro
+gus-fring-we-are-not-the-same: Gus Fring si sistema la cravatta; io e te non siamo uguali; sentirsi superiori con classe
+hades: Ade di Hercules con i capelli blu; seccato e sarcastico; dio degli inferi annoiato
+handsome-squidward: Squiddi bello; prima e dopo, affascinante e poi distrutto; trasformarsi in figo
+harry-potter-ok: Harry Potter disegnato che dice ok; va bene, ci rimango male; ok rassegnato
+hawkward: falco; che imbarazzo, gioco di parole; uccello rapace a disagio
+hedonism-bot: robot dorato che mangia l'uva in Futurama; vivere nel lusso; godersi i piaceri senza ritegno
+helpful-tyler-durden: Tyler Durden, Brad Pitt in Fight Club; consiglio da duro; regole di vita
+here-it-comes: tempesta di sabbia in Mad Max, uomo che urla; sta per arrivare la catastrofe; oddio eccolo che arriva
+hide-the-pain-harold: Harold il vecchietto con la tazza al computer; sorridere fuori e piangere dentro; tutto bene, fingo di stare bene
+high-dog: cane fumato; pensieri da strafatto; cane assonnato e rimbambito
+hipster-ariel: Ariel la Sirenetta con gli occhiali; lo facevo prima che fosse di moda; sirena alternativa
+hipster-kitty: gatto hipster; ascolto band che non conosci; snob dei gusti
+hoody-cat: gatto con la felpa; pigro ma fico; gatto teppista col cappuccio
+i-can-has-cheezburger: gatto che vuole il cheeseburger; posso avere?; gatto che chiede da mangiare
+i-feel-like-im-taking-crazy-pills: Mugatu di Zoolander che urla; sono l'unico che se ne accorge?; mi sembra di impazzire
+i-guarantee-it: George Zimmer di Men's Wearhouse; te lo garantisco; promessa da venditore
+i-have-no-idea-what-im-doing: cane al computer con la cravatta; non ho idea di cosa sto facendo; fingersi competente al lavoro
+i-immediately-regret-this-decision: Ron Burgundy nella fossa degli orsi; me ne pento subito; scelta sbagliata appena fatta
+i-know-that-feel-bro: abbraccio tra omini tristi; so cosa provi; consolarsi a vicenda
+i-made-this: l'ho fatto io, rubare il lavoro altrui; prendersi il merito; copiare e ripubblicare
+i-should-buy-a-boat-cat: gatto col giornale; dovrei comprarmi una barca; mi sento ricco dopo lo stipendio
+i-should-not-have-said-that: Hagrid; non dovevo dirlo; mi è scappato un segreto
+i-too-like-to-live-dangerously: Austin Powers al casinò; anche a me piace vivere pericolosamente; piccola trasgressione innocua
+i-was-told-there-would-be: Milton di Impiegati male con la spillatrice; mi avevano promesso che ci sarebbe stata la torta; promessa non mantenuta
+i-would-be-so-happy: Craig di South Park che spera; se solo potessi, sarei così felice; un desiderio semplice
+if-you-know-what-i-mean: Mr Bean disegnato; se capisci cosa intendo; doppio senso malizioso
+imagination-spongebob: SpongeBob con l'arcobaleno, immaginazione; basta usare la fantasia; illusione ottimista
+inception: Di Caprio in Inception; un sogno dentro un sogno; dobbiamo andare più a fondo
+inhaling-seagull: gabbiano che prende fiato e urla; trattenersi e poi esplodere; urlare la risposta che aspettavi
+inigo-montoya: Inigo Montoya de La storia fantastica; hai ucciso mio padre, preparati a morire; quella parola non significa quello che credi
+insanity-puppy: cucciolo di husky pazzerello; piccolo ma scatenato; cagnolino con gli occhi azzurri
+insanity-wolf: lupo pazzo e feroce; reazione estrema e violenta; risolvere le cose con la follia
+is-this-a-pigeon: ragazzo degli anime con la farfalla; scambiare una cosa per un'altra; è questo un piccione?
+its-a-trap: ammiraglio Ackbar di Star Wars; attento, è una fregatura; offerta troppo bella per essere vera
+its-not-going-to-happen: Regina George di Mean Girls; non succederà mai; smettila di sperarci
+jack-nicholson-the-shining-snow: Jack Nicholson congelato in Shining; muoio di freddo; congelato ad aspettare
+jack-sparrow-being-chased: Jack Sparrow che scappa dalla folla; fuggire dopo averla combinata; tutti mi inseguono
+jersey-santa: Babbo Natale palestrato; Natale tamarro; The Situation di Jersey Shore vestito da Babbo Natale
+jim-halpert-pointing-to-whiteboard: Jim di The Office con la lavagna; spiegare un concetto semplice; presentazione con dimostrazione
+joker-rainbow-hands: Joker con l'arcobaleno; ironia amara; immaginazione versione cattivo
+jon-stewart-skeptical: Jon Stewart del Daily Show; ma davvero? non ti credo; sopracciglio alzato
+jony-ive-redesigns-things: designer della Apple; abbiamo reinventato questa cosa; peggiorare un prodotto spacciandolo per innovazione
+joseph-ducreux: ritratto antico dell'uomo che indica; dire una frase moderna in linguaggio aulico; testi rap in italiano antico
+kevin-hart: Kevin Hart con gli occhi sgranati; che hai detto scusa?; incredulo per un'affermazione
+khaby-lame-shrug: Khaby Lame; bastava fare così; soluzione semplice contro trucco complicato
+kramer-whats-going-on-in-there: Kramer di Seinfeld con la luce rossa; che succede lì dentro?; vicino strano
+kyon-face-palm: Kyon di Haruhi Suzumiya; mano in faccia in versione anime; che disperazione gli altri
+laughing-goat: capra che ride; che risate; animale che sghignazza
+laughing-leo: Leonardo DiCaprio in Django Unchained; ridere sotto i baffi con superiorità; quando qualcuno sbaglia e tu te la ridi
+laughing-lizard: lucertola che ride; risatina sotto i baffi; hehehe
+laughing-villains: i cattivi che ridono tutti insieme; ci hai creduto davvero? hahaha; risata malvagia di gruppo
+left-exit-12-off-ramp: macchina che sterza all'ultimo per prendere l'uscita; cambiare strada per una tentazione; dovrei fare il mio dovere e invece
+legal-bill-murray: Bill Murray in macchina; dire una cosa discutibile come se niente fosse; tecnicamente è legale
+leo-strutting: Leonardo DiCaprio che cammina felice, Inception; passeggiare tutto contento; me ne vado con aria sicura
+leonardo-dicaprio-cheers: il grande Gatsby col calice; cin cin, alla salute; congratulazioni a tutti quelli che
+liam-neeson-taken: Liam Neeson al telefono in Io vi troverò; ti cercherò, ti troverò e ti ucciderò; minaccia calma
+life-finds-a-way: Jeff Goldblum, Ian Malcolm; in un modo o nell'altro ci si riesce; la natura trova una strada
+life-sucks: Charlie Brown e il cane sotto la pioggia, versione triste; la vita fa schifo; giornata no
+look-at-all-these: Julie Andrews in Tutti insieme appassionatamente; guarda quanti ce ne sono; girare felice sul prato di montagna
+look-at-me: Captain Phillips, pirata somalo; ora comando io; prendere il controllo
+malicious-advice-mallard: anatra dalla testa rossa, consigli cattivi; suggerimento perfido; ecco come fregare qualcuno
+mario-hammer-smash: Super Mario col martello; spaccare tutto; reazione eccessiva a un problemino
+marked-safe-from: contrassegnato al sicuro su Facebook; oggi l'ho scampata; salvo da qualcosa
+marvel-civil-war: Capitan America e Tony Stark che litigano; schierarsi in due fazioni; discussione tra ex amici
+maury-lie-detector: Maury con il risultato della macchina della verità; il test dice che è una bugia; smascherare un bugiardo in tv
+me-and-the-boys: io e i ragazzi, i nemici di Spider-Man; uscita con gli amici a fare cavolate; la mia banda
+mega-rage-face: faccina furiosa con l'occhio rosso; rabbia estrema; sono incazzato nero
+megamind-peeking: Megamind che si affaccia; niente ragazza?; deluso perché manca qualcosa
+member-berries: i ricordacchi, uva di South Park; ti ricordi quando?; nostalgia facile
+merida-brave: Merida di Ribelle the Brave; me la cavo da sola; ragazza rossa con l'arco
+michael-jackson-popcorn: Michael Jackson che mangia i popcorn, Thriller; godersi il litigio degli altri; sono qui solo per i commenti
+michael-phelps-death-stare: Phelps con lo sguardo assassino; ti fulmino con gli occhi; concentrato e arrabbiato prima della gara
+michael-scott-no-god-no: Steve Carell che urla disperato; oddio no, tutto ma non questo; notizia orribile
+milk-was-a-bad-choice: Ron Burgundy col latte; il latte è stata una pessima scelta; pentirsi di quello che hai bevuto o mangiato
+mocking-spongebob: SpongeBob gallina; rifare il verso a qualcuno; scritto maiuscolo e minuscolo a caso per sfottere
+money-money: The Mask coi soldi in mano, Jim Carrey; è arrivato lo stipendio; pieno di contanti
+monkey-business: scimmia al computer in ufficio; lavoro da scimmie; giornata inutile in ufficio
+monkey-puppet: pupazzo scimmia che guarda di lato; fare finta di niente quando ti hanno beccato; sguardo colpevole e imbarazzato
+mozart-not-sure: Mozart dubbioso; dubbio sulla musica classica; versione antica di Fry
+mr-krabs-blur: Mr Krab confuso con lo sfondo sfocato; aspetta, cosa sta succedendo?; stordito appena sveglio
+mr-mackey: il consulente scolastico di South Park, Mr Mackey; le droghe sono cattive, mkay; paternale a scuola
+mr-t-pity-the-fool: Mr T dell'A-Team, P.E. Baracus; compatisco lo stupido che; uomo con la cresta e le catene d'oro
+multi-doge: tanti doge insieme; invasione di shiba; troppi tutti uguali
+mystery-machine: Scooby-Doo e la banda nel furgone; scappiamo tutti; gruppo nel panico in macchina
+nailed-it: caduta dallo sci d'acqua; perfetto, riuscitissimo, detto ironicamente; fallimento spettacolare
+nice-guy-loki: Loki, Tom Hiddleston; sorriso furbo; gentile ma con secondi fini
+no-nappa-its-a-trick: Vegeta e Nappa di Dragon Ball; no Nappa, è un trucco; avvertire uno scemo che non ascolta
+no-patrick: No Patrick, la maionese non è uno strumento; correggere chi non ha capito niente; Patrick che fa domande assurde
+no-take-only-throw: cane con la palla in bocca; pretendere due cose incompatibili; dammelo ma senza prenderlo
+not-okay-rage-face: faccina triste okay; non va bene per niente; mi hai deluso
+nothing-to-do-here: omino col jetpack che vola via; qui non ho niente da fare, me ne vado; fuga da una situazione inutile
+officer-cartman: Cartman poliziotto; rispettate la mia autorità; darsi arie per un potere minuscolo
+oh-is-that-what-were-going-to-do-today: Ross o tizio pelato di Workaholics, litighiamo oggi?; ah, quindi oggi vogliamo discutere; non mi va di litigare
+oh-my-god-orange: faccia illuminata di arancione; oh mio dio; vista inquietante e inattesa
+okay-truck: camion con la faccia rassegnata; va be', okay; accettare la delusione
+one-does-not-simply: Boromir, Sean Bean nel Signore degli Anelli; non è mica così facile; non si può semplicemente fare una cosa
+oprah-you-get-a: Oprah che regala le macchine; uno a te, uno a te, uno a tutti; distribuire qualcosa a chiunque
+overjoyed: sagoma che salta al tramonto; felicità pura; ho avuto una bellissima notizia
+overly-manly-man: pugile d'epoca con i baffi; io la barba me la strappo a mani nude; esagerare con la virilità
+panik-kalm-panik: omino liscio nel panico; brutta notizia, poi sollievo, poi ancora peggio; ansia che torna
+paranoid-parrot: pappagallo paranoico; e se mi stessero guardando?; ansia per una cosa ridicola
+pathetic-spidey: Spider-Man a terra che raccoglie i soldi; gli altri guadagnano e io raccolgo le briciole; povero tra i ricchi
+patrick-says: Patrick col dito alzato; dire una scemenza convinto; sembra un'idea intelligente ma no
+patrick-stars-wallet: il portafoglio di Patrick, Man Ray; tutto torna, quindi è tuo? no; ammettere ogni prova ma negare la conclusione
+pawn-stars-best-i-can-do: Rick Harrison di Affari di famiglia; ti do dieci euro, di più non posso; offerta bassissima
+penguin-gang: banda di pinguini; arriva la gang; gruppetto di amici minacciosi
+pepperidge-farm-remembers: vecchietto dei Griffin col cappello di paglia; io me lo ricordo; ricordare i tempi andati in modo inquietante
+perfection: Thanos o attore in tre scene, bene, meglio, perfezione; tre versioni della stessa cosa; perfetto, Magneto
+permission-bane: Bane di Batman con la maschera; allora hai il mio permesso di morire; dare il permesso solennemente
+persian-cat-room-guardian: gatto persiano di guardia sullo sgabello; da qui non si passa; buttafuori peloso
+philosoraptor: dinosauro pensatore; se ci pensi bene, che paradosso; domanda filosofica assurda
+phoebe-teaching-joey: Phoebe e Joey di Friends; ripeti con me; insegnare qualcosa a chi non capisce
+picard-wtf: Picard di Star Trek con la mano aperta; ma che diavolo è?; perché mai, non ha senso
+pickup-line-panda: panda rimorchione; frase da rimorchio pessima; provarci in modo imbarazzante
+predator: Schwarzenegger coperto di fango; sopravvivere a qualcosa di duro; nascondersi nella giungla
+principal-skinner: preside Skinner dei Simpson; sono fuori dal mondo? no, sono i giovani che sbagliano; non ammettere di avere torto
+probably-not-a-good-idea: forse non è una buona idea; decisione avventata; sconsigliare una pazzia
+professor-oak: il professor Oak dei Pokémon; c'è un tempo e un luogo per ogni cosa; non è il momento
+put-it-somewhere-else-patrick: Patrick che dice di spostare la città da un'altra parte; mettiamolo altrove; spostare il problema invece di risolverlo
+question-rage-face: faccina interrogativa; eh? come mai?; punto di domanda
+quit-hatin: cammelli in macchina; smettetela di rosicare; me la godo e ignoro gli invidiosi
+rarity: Rarity di My Little Pony; reazione da diva; pony elegante e drammatica
+rich-raven: corvo ricco col cilindro; vantarsi dei soldi; vita da signori
+robots: esercito di robot, Io robot; l'intelligenza artificiale ci sostituirà; macchine che prendono il lavoro
+roll-safe-think-about-it: ragazzo col dito sulla tempia; non puoi fallire se non ci provi; furbata logica ma stupida
+ron-burgundy: Ron Burgundy di Anchorman al telegiornale; notizia dell'ultima ora ridicola; giornalista coi baffi
+ron-swanson: Ron Swanson di Parks and Recreation; opinione secca da uomo coi baffi; non mi interessa la gente
+running-away-balloon: omino trattenuto mentre insegue il palloncino giallo; vorrei ma qualcosa mi blocca; ostacolo tra me e il mio obiettivo
+ryan-gosling: Ryan Gosling, hey girl; frase romantica da sogno; il ragazzo perfetto che ti corteggia
+sad-cat: gattino triste con gli occhi in su; mi viene da piangere; trattatemi bene
+sad-keanu: Keanu solo al parco; mangiare da solo in tristezza; malinconia
+sad-pablo-escobar: Pablo Escobar in Narcos seduto sull'altalena; aspettare da solo annoiato; nessuno mi scrive
+sad-x-all-the-y: omino triste, devo proprio fare tutto?; non ce la faccio a pulire tutto; motivazione finita
+sadly-i-am-only-an-eel: purtroppo sono solo un'anguilla; vorrei ma non posso; limiti miei
+salt-bae: Salt Bae, Nusret; aggiungere un pizzico con stile; tocco finale
+samuel-jackson-glance: Samuel L. Jackson in Pulp Fiction; ripetilo se hai coraggio; sguardo minaccioso
+sarcastic-bear: orso sarcastico; oh poverino, scusami tanto; risposta ironica
+satisfied-seal: foca felice con gli occhi chiusi; soddisfazione per una piccola cosa; appagato
+say-the-line-bart: di' la battuta Bart, Simpson; ripetere il tormentone che tutti aspettano; sempre la solita frase e tutti applaudono
+scared-cat: gatto terrorizzato; che paura; spavento improvviso
+scary-harry: uomo coi capelli chiari che urla; panico, me ne sono accorto ora; terrore
+schrute-facts: Dwight Schrute di The Office; falso, in realtà; correggere gli altri con un fatto
+scooby-doo-mask-reveal: Fred che smaschera il fantasma; ecco chi c'era dietro a tutto; il vero colpevole
+scumbag-brain: cervello stronzo; ripensare alle figuracce prima di dormire; la mia mente mi sabota
+scumbag-minecraft: creeper di Minecraft; mi ha fatto esplodere la casa; frustrazione da videogioco
+scumbag-redditor: alieno di Reddit col berretto; utente medio dei forum; ipocrisia online
+sealed-fate: foca nel cestino; sono fregato; ormai è finita per me
+secure-parking: macchina parcheggiata sull'albero; parcheggio impossibile; qui non me la ruba nessuno
+see-nobody-cares: Jurassic Park, Dennis Nedry; visto? non importa a nessuno; sminuire quello che dici
+self-loathing-otter: lontra che mangia l'anguria; mi abbuffo e mi sento in colpa; piacere proibito
+sergeant-hartmann: Full Metal Jacket, palla di lardo; urlare gli ordini; istruttore militare
+seriously-face: faccina Robert Downey seria, sul serio?; stai scherzando spero; incredulità scocciata
+sexy-railroad-spiderman: Spider-Man sdraiato sui binari in posa; disegnami come una delle tue ragazze francesi; posa sensuale fuori luogo
+shocked-peter-griffin: Peter Griffin stupefatto; non me l'aspettavo; i Griffin bocca aperta
+shrek-cat: il gatto con gli stivali e gli occhioni; ti prego ti prego; fare gli occhi dolci per ottenere qualcosa
+shut-up-and-take-my-money: Fry con le banconote; zitto e prendi i miei soldi; lo compro subito
+sidious-error: Palpatine, l'imperatore di Star Wars; ironico, vero?; era tutto un mio piano
+sigmund-freud: Freud con il sigaro; c'entra tua madre; interpretazione psicologica
+simpsons-grandpa: nonno Simpson, Abe; raccontare una storia infinita senza senso; entrare e uscire subito
+skeptical-snake: serpente diffidente; qualcosa non mi torna; ti tengo d'occhio
+sleeping-shaq: Shaquille O'Neal che dorme; cosa importante: dormo, cosa stupida: sveglissimo; priorità sbagliate
+slenderman: uomo alto senza faccia nel bosco; storia dell'orrore; presenza inquietante
+slick-fry: Fry sicuro di sé; fare il figo con una ragazza; battuta per far colpo
+slowpoke: Slowpoke il Pokémon rosa; arrivare tardi con la notizia; hai sentito la novità? di tre anni fa
+smiling-cat: gatto sorridente; pensiero positivo; che bella giornata
+smirk-rage-face: faccina col ghigno; sono troppo furbo; compiaciuto
+smug-bear: orso compiaciuto; che soddisfazione; orso che se la tira
+snape: Severus Piton di Harry Potter; ovviamente, detto con disprezzo; professore cupo
+so-hot-right-now: Zoolander, Will Ferrell; è di gran moda in questo momento; ne parlano tutti
+so-i-got-that-goin-for-me: Bill Murray in Palla da golf; almeno ho questo, che non è male; una consolazione nella sfortuna
+so-i-guess-you-can-say-things-are-getting-pretty-serious: Kip di Napoleon Dynamite; direi che la cosa si fa seria; relazione che decolla per una sciocchezza
+socially-awesome-awkward-penguin: pinguino rosso e poi blu; partire bene e finire in figuraccia; stavo andando alla grande e poi
+socially-awesome-penguin: pinguino rosso sicuro di sé; successo sociale; ho detto la cosa giusta
+socially-awkward-awesome-penguin: pinguino blu e poi rosso; inizio imbarazzante ma finale trionfale; salvarsi in extremis
+socially-awkward-penguin: pinguino blu; figuraccia con la gente; salutare qualcuno che non stava salutando te
+sparta-leonidas: Leonida di 300, Gerard Butler; urlo di guerra; dichiarare qualcosa con furia
+spider-man-triple: tre Spider-Man che si indicano; è colpa tua, no tua, no sua; tre cose uguali
+spiderman-camera: Spider-Man con la macchina fotografica; faccio una foto; fotografo improvvisato
+spiderman-computer-desk: Spider-Man seduto alla scrivania; io al lavoro che non lavoro; annuncio importante dall'ufficio
+spiderman-hospital: Spider-Man in ospedale; sono malato e moribondo; febbre a 37
+spiderman-peter-parker: Tobey Maguire col sorrisetto; me la rido sotto i baffi; compiaciuto in segreto
+spiderman-pointing-at-spiderman: due Spider-Man identici; siamo uguali; accusarsi a vicenda della stessa cosa
+squidward-window: Squiddi alla finestra che guarda SpongeBob e Patrick; escluso dal divertimento; io a casa mentre gli altri escono
+star-wars-no: Darth Vader e Luke Skywalker; io sono tuo padre; rivelazione sconvolgente
+star-wars-yoda: il maestro Yoda; frase saggia al contrario; fare o non fare, non c'è provare
+steve-harvey-shrug: Steve Harvey con le braccia aperte; boh, che vi devo dire; presentatore perplesso
+steve-jobs-pointing: Steve Jobs; presentare una nuova funzione; tu lo stai usando male
+stonks: omino in giacca col grafico che sale; investimento geniale, si fa per dire; guadagnare con una scelta stupida
+stop-it-get-some-help: Michael Jordan nella pubblicità; basta, fatti vedere da qualcuno; hai un problema, chiedi aiuto
+stop-it-patrick-youre-scaring-him: smettila Patrick, lo stai spaventando; Squiddi terrorizzato; malinteso che finisce male
+stop-trying-to-make-fetch-happen: Regina George col cappello da Babbo Natale; non diventerà mai una moda; piantala con questa espressione
+super-birthday-squirrel: scoiattolo col cappellino di compleanno; tanti auguri; festa piccola
+super-cool-ski-instructor: maestro di sci di South Park; se lo fai te ne pentirai; avviso su un errore da principianti
+surprised-frodo: Frodo, Elijah Wood; occhi azzurri spaventati; oh, questa non me l'aspettavo
+surprised-koala: koala scioccato con la foglia; davvero?; notizia inattesa mentre mangi
+surprised-pikachu: Pikachu scioccato; ma va? chi l'avrebbe mai detto; conseguenza prevedibile di una mia scemenza
+suspicious-cat: gatto sospettoso; so che sei stato tu; non mi fido
+sweaty-concentrated-rage-face: faccina che suda concentrata; momento di tensione; non sbagliare adesso
+take-a-seat-cat: gatto al bancone; siediti, dobbiamo parlare; discorso serio
+talk-to-spongebob: Squiddi che fa la predica a SpongeBob; ramanzina; lamentela con aggiunta
+team-rocket: Team Rocket, Jessie, James e Meowth; ripartiamo alla velocità della luce; piano destinato a fallire
+tears-of-joy: faccina che piange di gioia; commosso, che bello; lacrime di felicità
+tech-impaired-duck: anatra negata con la tecnologia; non funziona niente, avevo il cavo staccato; genitori col computer
+that-would-be-great: Lumbergh di Impiegati male con la tazza; se potessi farlo sarebbe fantastico; capo passivo aggressivo
+the-bobs: i due Bob di Impiegati male; ma tu esattamente cosa fai qui?; colloquio con i consulenti
+the-critic: il critico, Jay Sherman; recensione altezzosa; fa schifo
+the-most-interesting-cat-in-the-world: gatto più interessante del mondo; non sempre lo faccio, ma quando lo faccio; gatto di classe
+the-most-interesting-man-in-the-world: uomo della birra Dos Equis; non sempre, ma quando capita; signore elegante con la barba
+the-problem-is: dottore col bambino disperato; il guaio è che; diagnosi preoccupante
+the-rock-driving: The Rock al volante; si gira di scatto per quello che ha detto; conversazione in macchina
+the-scroll-of-truth: la pergamena della verità; una verità che non vuoi sentire; quindici anni di ricerca per niente
+the-worst-day-of-your-life-so-far: Homer e Bart; il giorno peggiore della tua vita, finora; andrà ancora peggio
+they-dont-know: tipo in un angolo alla festa; loro non sanno che io; solo in mezzo alla gente
+theyre-the-same-picture: Pam di The Office; sono la stessa immagine; trovare le differenze tra due cose identiche
+this-is-fine: cagnolino col cappello nella stanza in fiamme; va tutto bene; ignorare i problemi e bere il caffè
+this-is-where-id-put-my-trophy: Fantagenitori, il padre di Timmy; ecco dove metterei la mia ragazza, se ne avessi una; mancanza dolorosa
+three-headed-dragon: drago a tre teste di cui una scema; due seri e uno idiota; l'amico stupido del gruppo
+today-was-a-good-day: Ice Cube in macchina; oggi è andato tutto bene; una bella giornata per una volta
+tom-hardy: Tom Hardy col cappello in Peaky Blinders; sguardo diffidente; non mi piace come suona
+trade-offer: scambio, io ricevo e tu ricevi; proposta poco conveniente; ragazzo in completo con le dita unite
+troll-face: faccina del troll; ti ho fregato, problemi?; prendere in giro la gente
+turkey: tacchino con la ruota; pavoneggiarsi; pranzo del Ringraziamento
+tuxedo-winnie-the-pooh: Winnie the Pooh in smoking; la versione elegante; dire la stessa cosa con parole raffinate
+two-buttons: scelta impossibile con sudore; non so quale prendere, li voglio tutti e due; uomo rosso indeciso
+two-guys-on-a-bus: due sull'autobus, uno triste e uno felice; stesso viaggio, punti di vista opposti; pessimista e ottimista
+two-paths: bivio tra il castello luminoso e quello oscuro; scegliere la strada facile o quella difficile; una via buona e una cattiva
+types-of-headaches: emicrania, ipertensione, stress; quella cosa che fa venire il peggior mal di testa; dolore a tutta la testa
+unhelpful-high-school-teacher: prof che non aiuta; l'insegnante ingiusta; professoressa davanti alla cartina
+uno-draw-25-cards: o fai questo o peschi venticinque carte; piuttosto che ammetterlo pesco tutto il mazzo; testardo che gioca a UNO
+unpopular-opinion-puffin: pulcinella di mare; so che mi odierete ma la penso così; opinione controcorrente
+unsettled-tom: Tom di Tom e Jerry inquieto; ho visto qualcosa che non dovevo; disagio
+vince-mcmahon-reaction: Vince McMahon del wrestling che cade dalla sedia; sempre più entusiasta; ogni dettaglio è meglio del precedente
+waiting-skeleton: scheletro sulla panchina; ancora aspetto; attesa eterna di una risposta
+we-dont-do-that-here: Black Panther, T'Challa; qui da noi non si usa; fermare un comportamento
+we-have-food-at-home: mamma, possiamo prendere il McDonald's? c'è da mangiare a casa; la versione tarocca che hai già; quello che c'è a casa
+weird-stuff-i-do-potoo: uccello con gli occhi enormi; strane abitudini che ho solo io; confesso una stranezza
+welcome-to-the-internets: gatto con i laser sul cavallo e l'arcobaleno; benvenuto su internet; follia totale del web
+well-that-escalated-quickly: Ron Burgundy, Anchorman; è sfuggita di mano; litigio nato da niente
+what-a-country: dottor Nick dei Simpson; che paese!; contraddizione assurda dello Stato
+what-are-ya-gonna-do: che ci vuoi fare; situazione senza rimedio; alzare le spalle rassegnati
+what-color-do-you-want-your-dragon: Babbo Natale e la bambina che vuole un drago; sii realistica; desiderio più impossibile di un drago
+what-if-i-told-you: Matrix; ti rivelo una verità scomoda; pillola rossa
+what-is-this-a-center-for-ants: Derek Zoolander col modellino; è minuscolo; porzione o stanza troppo piccola
+what-really-grinds-my-gears: Peter Griffin al telegiornale; sapete cosa mi dà sui nervi?; sfogo su una piccola cosa irritante
+what-the-hell-is-this: Noè con gli animali dell'arca; e questo cosa sarebbe?; incrocio assurdo tra due cose
+what-year-is-it: Robin Williams in Jumanji; che anno è?; tornare dopo tantissimo tempo
+when-im-in-a-competition-and-my-opponent-is: quando gareggio e il mio avversario è; non posso competere con uno così; gara di stupidità persa
+where-monkey: scimmie sul divano; dov'è la scimmia?; programma tv con gli oranghi
+whisper-and-goosebumps: sussurrare all'orecchio e pelle d'oca; parole che danno i brividi; frase sexy inaspettata
+who-would-win: scontro tra due avversari; una cosa potentissima contro una sciocchezza; chi vince?
+why-is-the-rum-gone: Jack Sparrow senza rum; perché è finito?; manca proprio la cosa più importante
+why-shouldnt-i-keep-it: Bilbo Baggins con l'anello; dopotutto, perché non dovrei tenerlo?; non voler restituire una cosa
+winter-is-coming: Ned Stark, Il Trono di Spade; l'inverno sta arrivando; prepararsi al peggio
+woah-kitty: gatto nero col dente storto; wow, calma; gatto sbalordito
+wolf-of-wall-street-laughing: Di Caprio in The Wolf of Wall Street; ridere a crepapelle; mi rido di chi ci è cascato
+woman-yelling-at-cat: donna che strilla e gatto bianco a tavola; accusare qualcuno che resta impassibile; litigare con chi se ne frega
+wrong-neighborhood-cats: gatti teppisti in gruppo; hai sbagliato quartiere; banda pronta alla rissa
+x-x-everywhere: Buzz e Woody; ce ne sono dappertutto; invasione di qualcosa
+y-u-no: omino con le braccia tese; perché non lo fai?; rabbia per una cosa ovvia non fatta
+yall-got-any-more-of-that: Dave Chappelle, Tyrone il tossico; ne avete ancora un po'?; in astinenza da qualcosa
+yao-ming-laugh: Yao Ming; ma per favore, che ridere; risata menefreghista
+yeah-rage-face: faccina che esulta col braccio alzato; evvai; vittoria
+yo-dawg-heard-you-like: Xzibit di Pimp My Ride; ho messo una cosa dentro la stessa cosa; cose ricorsive
+you-guys-are-getting-paid: Come ti spaccio la famiglia; ma voi venite pagati?; stagista che lavora gratis
+you-should-feel-bad: Zoidberg; dovresti vergognarti; il tuo lavoro è brutto
+you-sit-on-a-throne-of-lies: Will Ferrell elfo, Elf; siedi su un trono di bugie; sei un bugiardo
+you-underestimate-my-power: Anakin contro Obi-Wan sulla lava; sottovaluti il mio potere; avvertimento prima di fallire
+you-were-the-chosen-one: Obi-Wan disperato; eri tu il prescelto; tradito da chi doveva salvarci
+youre-something-of-a-scientist-myself: Norman Osborn, Willem Dafoe; anch'io me ne intendo un po'; spacciarsi per competente
+zoidberg-explaining: Zoidberg di Futurama col camice; perché non Zoidberg?; spiegazione strampalata
