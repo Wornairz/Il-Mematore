@@ -1,0 +1,58 @@
+"""Vector index over the templates, kept in memory: a few thousand rows need no database."""
+import hashlib
+from pathlib import Path
+
+import numpy as np
+
+CACHE_DIR = Path(__file__).resolve().parents[2] / ".cache"
+
+# name -> (fastembed model, query prefix, passage prefix). All multilingual: requests are in Italian,
+# the dataset is in English.
+MODELS = {
+    "minilm": ("sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2", "", ""),
+    "mpnet": ("sentence-transformers/paraphrase-multilingual-mpnet-base-v2", "", ""),
+    "e5-large": ("intfloat/multilingual-e5-large", "query: ", "passage: "),
+    "potion": ("minishlab/potion-multilingual-128M", "", ""),
+}
+DEFAULT_MODEL = "e5-large"
+
+
+class Embedder:
+    def __init__(self, name):
+        from fastembed import TextEmbedding
+        model, self.query_prefix, self.passage_prefix = MODELS[name]
+        self.model = TextEmbedding(model_name=model)
+
+    def _encode(self, texts):
+        v = np.array(list(self.model.embed(texts)), dtype=np.float32)
+        return v / np.linalg.norm(v, axis=1, keepdims=True)
+
+    def passages(self, texts):
+        return self._encode([self.passage_prefix + t for t in texts])
+
+    def query(self, text):
+        return self._encode([self.query_prefix + text])[0]
+
+
+class Index:
+    def __init__(self, templates, model=DEFAULT_MODEL, embedder=None):
+        self.templates = templates
+        self.embedder = embedder or Embedder(model)
+        texts = [t.text() for t in templates]
+        if embedder:
+            self.vectors = embedder.passages(texts)
+            return
+        # The cache is keyed by the texts, so it is rebuilt by itself when the dataset changes.
+        key = hashlib.sha1("\n".join([model, *texts]).encode()).hexdigest()[:16]
+        cached = CACHE_DIR / f"{model}-{key}.npy"
+        if cached.exists():
+            self.vectors = np.load(cached)
+        else:
+            self.vectors = self.embedder.passages(texts)
+            CACHE_DIR.mkdir(exist_ok=True)
+            np.save(cached, self.vectors)
+
+    def search(self, query, k=10):
+        """The k closest templates, as [(Template, similarity)], best first."""
+        scores = self.vectors @ self.embedder.query(query)
+        return [(self.templates[i], float(scores[i])) for i in np.argsort(-scores)[:k]]

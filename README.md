@@ -1,17 +1,55 @@
 # Il Mematore
 
-Bot Telegram per cercare e creare meme in linguaggio naturale.
+Server MCP per cercare meme in linguaggio naturale. Le interfacce (Claude, ChatGPT, un bot) stanno fuori e si collegano al server: capire la richiesta e scegliere tra i candidati spetta a loro. Qui non c'è nessun LLM e non serve nessuna chiave API.
 
-## Ricerca dei meme
+| Parte | Cosa fa |
+|---|---|
+| `mematore/catalog.py` | legge i template dalla repo [meme-dataset](https://github.com/Wornairz/meme-dataset) |
+| `mematore/rag/` | la ricerca: embedding multilingue e indice in memoria |
+| `mematore/render/` | scrive i testi sull'immagine |
+| `mematore/server.py` | il server MCP, uno strato sottile sopra le altre parti |
 
-I template sono letti dalla repo [meme-dataset](https://github.com/Wornairz/meme-dataset) (di default la cartella `../meme-dataset`, oppure `MEME_DATASET_DIR`).
-Ogni template diventa un testo (nome, alias, descrizione, uso) e un modello di embedding multilingue lo confronta con la richiesta in italiano. L'indice sta in memoria e si ricostruisce da solo quando il dataset cambia (cache in `.cache/`).
+`rag` e `render` non si conoscono tra loro e non sanno nulla di MCP: lo controlla `tests/test_separation.py`.
+
+## Avvio
+
+`meme-dataset` va clonata accanto a questa repo, oppure indicata con `MEME_DATASET_DIR`.
 
 ```bash
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python -m mematore "il meme del tizio che guarda un'altra mentre la fidanzata si arrabbia"
-python -m eval.run --models minilm mpnet e5-large potion --modes vector -v   # misura su eval/queries.yml
-pytest
+python -m mematore.rag "il tizio che suda davanti a due pulsanti"   # solo la ricerca; la prima volta scarica il modello (2,2 GB)
+python -m mematore.server          # server MCP su stdio
+python -m mematore.server --http   # server MCP su http://127.0.0.1:8000/mcp
 ```
 
-`mematore/agent.py` sceglie tra i candidati con un LLM; è una semplice funzione `complete(system, user) -> str`, quindi funziona con qualsiasi provider.
+Per Claude Desktop, in `claude_desktop_config.json` (con i percorsi veri):
+
+```json
+{
+  "mcpServers": {
+    "il-mematore": {
+      "command": "/percorso/Il-Mematore/.venv/bin/python",
+      "args": ["-m", "mematore.server"],
+      "env": { "PYTHONPATH": "/percorso/Il-Mematore" }
+    }
+  }
+}
+```
+
+Il server HTTP non ha autenticazione: per ora va usato solo in locale.
+
+## Strumenti
+
+- `search_memes(query, n)`: i template più vicini per significato, con descrizione, uso, testi richiesti e indirizzo dell'immagine.
+- `get_template(slug)`: i dettagli di un template e la sua immagine.
+- `render_meme(slug, layout, texts)`: scrive i testi e restituisce l'immagine. Se un testo non ci sta, l'errore dice quanto può essere lungo. Dei template GIF usa solo il primo fotogramma.
+
+## Test
+
+```bash
+pytest                         # veloci, senza modello
+python -m eval.rag.run -v      # quanto spesso la ricerca trova il meme giusto
+```
+
+L'indice si ricostruisce da solo quando cambiano i testi del dataset (cache in `.cache/`).
