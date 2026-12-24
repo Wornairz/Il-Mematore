@@ -1,5 +1,6 @@
 """Vector index over the templates, kept in memory: a few thousand rows need no database."""
 import hashlib
+import os
 from pathlib import Path
 
 import numpy as np
@@ -23,7 +24,11 @@ class Embedder:
     def __init__(self, name):
         from fastembed import TextEmbedding
         model, self.query_prefix, self.passage_prefix = MODELS[name]
-        self.model = TextEmbedding(model_name=model)
+        self.model = TextEmbedding(
+            model_name=model,
+            # fastembed would use the temporary folder, which macOS empties: 2 GB to download again.
+            cache_dir=os.environ.get("FASTEMBED_CACHE_PATH", str(CACHE_DIR / "models")),
+        )
 
     def _encode(self, texts):
         v = np.array(list(self.model.embed(texts)), dtype=np.float32)

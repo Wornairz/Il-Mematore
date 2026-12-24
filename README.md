@@ -56,4 +56,4 @@ pytest                         # veloci, senza modello
 python -m eval.rag.run -v      # quanto spesso la ricerca trova il meme giusto
 ```
 
-L'indice si ricostruisce da solo quando cambiano i testi (cache in `.cache/`).
+L'indice si ricostruisce da solo quando cambiano i testi. Indice e modello stanno in `.cache/`.
