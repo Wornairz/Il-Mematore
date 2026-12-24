@@ -11,19 +11,25 @@ Server MCP per cercare meme in linguaggio naturale. Le interfacce (Claude, ChatG
 
 `rag` e `render` non si conoscono tra loro e non sanno nulla di MCP: lo controlla `tests/test_separation.py`.
 
-## Avvio
+## Installazione
 
-`meme-dataset` va clonata accanto a questa repo, oppure indicata con `MEME_DATASET_DIR`.
+Servono git, Python (3.10 o più recente: provato con la 3.13) e circa 3 GB liberi. Le due repo vanno clonate una accanto all'altra.
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
+git clone https://github.com/Wornairz/meme-dataset.git
+git clone https://github.com/Wornairz/Il-Mematore.git
+cd Il-Mematore
+python3 -m venv .venv
+source .venv/bin/activate            # su Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python -m mematore.rag "il tizio che suda davanti a due pulsanti"   # solo la ricerca; la prima volta scarica il modello (2,2 GB)
-python -m mematore.server          # server MCP su stdio
-python -m mematore.server --http   # server MCP su http://127.0.0.1:8000/mcp
+python -m mematore.rag "il tizio che suda davanti a due pulsanti"
 ```
 
-Per Claude Desktop, in `claude_desktop_config.json` (con i percorsi veri):
+L'ultimo comando prova la ricerca: il primo risultato deve essere `two-buttons`. Va eseguito prima di passare a Claude Desktop, perché la prima volta scarica il modello (2,2 GB) e costruisce l'indice, e ci mette qualche minuto.
+
+### Collegarlo a Claude Desktop
+
+In Claude Desktop apri Impostazioni > Sviluppatore > Modifica configurazione, che porta al file `claude_desktop_config.json`. Aggiungi `il-mematore` dentro `mcpServers`, lasciando gli altri server che ci sono già. Al posto di `/percorso` metti la cartella che contiene le due repo:
 
 ```json
 {
@@ -36,6 +42,23 @@ Per Claude Desktop, in `claude_desktop_config.json` (con i percorsi veri):
   }
 }
 ```
+
+Su Windows il comando è `C:\\percorso\\Il-Mematore\\.venv\\Scripts\\python.exe`, con le barre doppie anche in `PYTHONPATH`.
+
+Chiudi del tutto Claude Desktop, riaprilo e chiedi per esempio "cercami il meme del tizio che suda davanti a due pulsanti".
+
+### Aggiornarlo
+
+`git pull` in tutte e due le cartelle, poi riavvia Claude Desktop.
+
+### Altri client
+
+```bash
+python -m mematore.server          # su stdio: lo avvia il client
+python -m mematore.server --http   # su http://127.0.0.1:8000/mcp
+```
+
+Se `meme-dataset` sta altrove, indicala con la variabile `MEME_DATASET_DIR`.
 
 Il server HTTP non ha autenticazione: per ora va usato solo in locale.
 
