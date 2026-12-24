@@ -9,10 +9,12 @@ import argparse
 import os
 import threading
 from functools import lru_cache
+from pathlib import Path
 from typing import Annotated, Literal
 from urllib.parse import quote
 
 from mcp.server import MCPServer
+from mcp.server.apps import Apps
 from mcp.server.mcpserver import Image
 from mcp.server.mcpserver.exceptions import ToolError
 from mcp.types import ToolAnnotations
@@ -66,8 +68,28 @@ def _summary(t):
             "image_url": IMAGES_URL + quote(t.image.name)}
 
 
-mcp = MCPServer("il-mematore", title="Il Mematore", instructions=INSTRUCTIONS)
 READ_ONLY = ToolAnnotations(read_only_hint=True, open_world_hint=False)
+
+# Chat apps keep the pictures returned by a tool folded away: this view shows the finished meme in the chat.
+VIEWER = "ui://il-mematore/meme.html"
+apps = Apps()
+apps.add_html_resource(VIEWER, Path(__file__).with_name("viewer.html").read_text(encoding="utf-8"))
+
+
+@apps.tool(resource_uri=VIEWER, annotations=READ_ONLY, structured_output=False)
+def render_meme(
+    slug: Annotated[str, Field(description="The template, as returned by search_memes")],
+    layout: Annotated[Literal["ttbt", "boxes"], Field(description="One of the layouts of that template")],
+    texts: Annotated[list[str], Field(description='One text per role of the layout, in the same order. "" leaves one empty')],
+) -> list:
+    """Make the meme: write the texts on a template and return the picture. Do not describe the result: it is shown."""
+    try:
+        return [Image(data=render(_template(slug), layout, texts), format="jpeg")]
+    except RenderError as e:
+        raise ToolError(str(e)) from e
+
+
+mcp = MCPServer("il-mematore", title="Il Mematore", instructions=INSTRUCTIONS, extensions=[apps])
 
 
 @mcp.tool(annotations=READ_ONLY)
@@ -86,19 +108,6 @@ def get_template(slug: Annotated[str, Field(description="A slug returned by sear
     layouts = {name: [{"role": r, "max_chars": c} for r, c in zip(roles, capacities(t, name))]
                for name, roles in t.roles().items()}
     return [{**_summary(t), "aliases": t.aliases, "layouts": layouts}, Image(data=blank(t), format="jpeg")]
-
-
-@mcp.tool(annotations=READ_ONLY, structured_output=False)
-def render_meme(
-    slug: Annotated[str, Field(description="The template, as returned by search_memes")],
-    layout: Annotated[Literal["ttbt", "boxes"], Field(description="One of the layouts of that template")],
-    texts: Annotated[list[str], Field(description='One text per role of the layout, in the same order. "" leaves one empty')],
-) -> Image:
-    """Make the meme: write the texts on a template and return the picture."""
-    try:
-        return Image(data=render(_template(slug), layout, texts), format="jpeg")
-    except RenderError as e:
-        raise ToolError(str(e)) from e
 
 
 def main():

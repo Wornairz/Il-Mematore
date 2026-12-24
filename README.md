@@ -66,7 +66,7 @@ Il server HTTP non ha autenticazione: per ora va usato solo in locale.
 
 - `search_memes(query, n)`: i template più vicini per significato, con descrizione, uso, testi richiesti e indirizzo dell'immagine.
 - `get_template(slug)`: i dettagli di un template e la sua immagine.
-- `render_meme(slug, layout, texts)`: scrive i testi e restituisce l'immagine. Se un testo non ci sta, l'errore dice quanto può essere lungo. Dei template GIF usa solo il primo fotogramma.
+- `render_meme(slug, layout, texts)`: scrive i testi e restituisce l'immagine. Se un testo non ci sta, l'errore dice quanto può essere lungo. Dei template GIF usa solo il primo fotogramma. Nelle app che supportano le [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview), come Claude Desktop, il meme compare direttamente in chat con il pulsante per scaricarlo (`mematore/viewer.html`).
 
 ## Frasi in italiano
 

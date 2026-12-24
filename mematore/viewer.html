@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- MCP Apps view: shows in the chat the picture returned by render_meme, with a button to save it.
+     Clients that do not support views ignore it and get the picture in the tool result. -->
+<html lang="it">
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<style>
+  body { margin: 0; font: 14px system-ui, sans-serif; text-align: center; }
+  img { display: block; max-width: 100%; max-height: 560px; margin: 0 auto; border-radius: 8px; }
+  button { margin: 10px; padding: 6px 14px; font: inherit; border: 1px solid #8888; border-radius: 8px; background: none; color: inherit; cursor: pointer; }
+  p { margin: 12px; }
+</style>
+<body>
+<p id="status">Preparo il meme…</p>
+<img id="meme" alt="" hidden>
+<button id="save" type="button" hidden>Scarica</button>
+<script>
+  const $ = id => document.getElementById(id);
+  const pending = new Map();
+  let nextId = 1, canSave = false, name = "meme", image = null;
+
+  const post = message => parent.postMessage({ jsonrpc: "2.0", ...message }, "*");
+  const notify = (method, params = {}) => post({ method, params });
+  const request = (method, params) => new Promise((resolve, reject) => {
+    const id = nextId++;
+    pending.set(id, { resolve, reject });
+    post({ id, method, params });
+  });
+
+  const say = text => { $("status").textContent = text; $("status").hidden = !text; };
+
+  function show(result) {
+    image = (result.content || []).find(c => c.type === "image");
+    if (!image) return say(result.isError ? "Meme non riuscito." : "Nessuna immagine.");
+    $("meme").src = `data:${image.mimeType};base64,${image.data}`;
+    $("meme").hidden = false;
+    $("save").hidden = !canSave;
+    say("");
+  }
+
+  const on = {
+    "ui/notifications/tool-input": p => {
+      const { slug, texts } = p.arguments || {};
+      name = String(slug || name).replace(/[^a-z0-9-]/gi, "");
+      $("meme").alt = [slug, ...(texts || [])].filter(Boolean).join(" - ");
+    },
+    "ui/notifications/tool-result": show,
+    "ui/notifications/tool-cancelled": () => say("Annullato."),
+  };
+
+  addEventListener("message", event => {
+    const m = event.data;
+    if (event.source !== parent || !m || m.jsonrpc !== "2.0") return;
+    if (m.method) {
+      if (on[m.method]) on[m.method](m.params || {});
+      else if (m.id !== undefined) post({ id: m.id, result: {} });  // ping, teardown
+    } else if (pending.has(m.id)) {
+      const { resolve, reject } = pending.get(m.id);
+      pending.delete(m.id);
+      m.error ? reject(m.error) : resolve(m.result);
+    }
+  });
+
+  $("save").addEventListener("click", () => {
+    const uri = `file:///${name}.jpg`;
+    request("ui/download-file", {
+      contents: [{ type: "resource", resource: { uri, mimeType: image.mimeType, blob: image.data } }],
+    }).catch(() => say("Non riesco a scaricarlo."));
+  });
+
+  new ResizeObserver(() => notify("ui/notifications/size-changed", {
+    height: Math.ceil(document.body.getBoundingClientRect().height),
+  })).observe(document.body);
+
+  request("ui/initialize", {
+    appInfo: { name: "il-mematore", version: "1.0.0" },
+    appCapabilities: {},
+    protocolVersion: "2026-01-26",
+  }).then(r => {
+    canSave = Boolean(r.hostCapabilities && r.hostCapabilities.downloadFile);
+    $("save").hidden = !(canSave && image);
+    notify("ui/notifications/initialized");
+  });
+</script>
+</body>
+</html>

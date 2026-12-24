@@ -60,7 +60,7 @@ blue-futurama-fry: Fry di Futurama versione blu; sguardo sospettoso; non mi conv
 boardroom-meeting-suggestion: riunione aziendale dove buttano uno dalla finestra; il capo chiede idee e punisce chi dice la verità; proporre una cosa sensata e venire cacciato
 bongo-cat: gattino bianco che suona i bonghi; battere le zampe a ritmo; gatto che fa musica
 bonobo-lyfe: scimmie che ridono insieme; ridere con un amico di una cosa che capite solo voi; due bonobo
-bothered-bond: James Bond infastidito, Daniel Craig; mi stai dando fastidio; sguardo seccato
+bothered-bond: James Bond infastidito, Pierce Brosnan; mi stai dando fastidio; sguardo seccato
 brian-griffin: Brian il cane dei Griffin; commento ironico; cane bianco parlante
 bubbles-trailer-park: Bubbles di Trailer Park Boys con gli occhialoni; tipo strambo e ingenuo; uomo con lenti spessissime
 buff-doge-vs-cheems: cane palestrato contro cagnolino triste; una volta eravamo forti, oggi siamo delle mezze calzette; confronto tra ieri e oggi
@@ -137,7 +137,7 @@ fat-cat: gatto ciccione in salopette; ho mangiato troppo; pigrizia e pancia pien
 fear-and-loathing-cat: gatto con cappello e occhiali fuori dal finestrino; viaggio folle in macchina; paura e delirio a Las Vegas
 finding-neverland: Johnny Depp che consola il bambino sulla panchina; bambino che piange; dare una risposta dolce a chi soffre
 finn-the-human: Finn di Adventure Time che urla; entusiasmo urlato; ragazzino col cappello bianco
-first-try: Buzz Lightyear, buona la prima; ci sono riuscito al primo colpo; mentire su quanti tentativi ci sono voluti
+first-try: Lego Batman e Benny l'astronauta, The Lego Movie; buona la prima; ci sono riuscito al primo colpo
 flex-tape: Phil Swift con il nastro adesivo sulla perdita d'acqua; mettere una pezza a un problema enorme; rattoppo provvisorio
 forever-alone-happy: faccina forever alone contenta; da solo ma felice; single con una gioia inaspettata
 foul-bachelor-frog: rana dello scapolo sporcaccione; vivere da solo nel disordine; annuso la maglietta e la rimetto
@@ -168,7 +168,7 @@ harry-potter-ok: Harry Potter disegnato che dice ok; va bene, ci rimango male; o
 hawkward: falco; che imbarazzo, gioco di parole; uccello rapace a disagio
 hedonism-bot: robot dorato che mangia l'uva in Futurama; vivere nel lusso; godersi i piaceri senza ritegno
 helpful-tyler-durden: Tyler Durden, Brad Pitt in Fight Club; consiglio da duro; regole di vita
-here-it-comes: tempesta di sabbia in Mad Max, uomo che urla; sta per arrivare la catastrofe; oddio eccolo che arriva
+here-it-comes: uomo che si fa un selfie urlando davanti al tornado di sabbia; sta per arrivare la catastrofe; oddio eccolo che arriva
 hide-the-pain-harold: Harold il vecchietto con la tazza al computer; sorridere fuori e piangere dentro; tutto bene, fingo di stare bene
 high-dog: cane fumato; pensieri da strafatto; cane assonnato e rimbambito
 hipster-ariel: Ariel la Sirenetta con gli occhiali; lo facevo prima che fosse di moda; sirena alternativa
@@ -211,14 +211,14 @@ kyon-face-palm: Kyon di Haruhi Suzumiya; mano in faccia in versione anime; che d
 laughing-goat: capra che ride; che risate; animale che sghignazza
 laughing-leo: Leonardo DiCaprio in Django Unchained; ridere sotto i baffi con superiorità; quando qualcuno sbaglia e tu te la ridi
 laughing-lizard: lucertola che ride; risatina sotto i baffi; hehehe
-laughing-villains: i cattivi che ridono tutti insieme; ci hai creduto davvero? hahaha; risata malvagia di gruppo
+laughing-villains: il Dottor Male e i suoi scagnozzi che ridono, Austin Powers; ci hai creduto davvero? hahaha; risata malvagia di gruppo
 left-exit-12-off-ramp: macchina che sterza all'ultimo per prendere l'uscita; cambiare strada per una tentazione; dovrei fare il mio dovere e invece
 legal-bill-murray: Bill Murray in macchina; dire una cosa discutibile come se niente fosse; tecnicamente è legale
 leo-strutting: Leonardo DiCaprio che cammina felice, Inception; passeggiare tutto contento; me ne vado con aria sicura
 leonardo-dicaprio-cheers: il grande Gatsby col calice; cin cin, alla salute; congratulazioni a tutti quelli che
 liam-neeson-taken: Liam Neeson al telefono in Io vi troverò; ti cercherò, ti troverò e ti ucciderò; minaccia calma
 life-finds-a-way: Jeff Goldblum, Ian Malcolm; in un modo o nell'altro ci si riesce; la natura trova una strada
-life-sucks: Charlie Brown e il cane sotto la pioggia, versione triste; la vita fa schifo; giornata no
+life-sucks: Finn e Jake di Adventure Time seduti sotto la pioggia; la vita fa schifo; giornata no
 look-at-all-these: Julie Andrews in Tutti insieme appassionatamente; guarda quanti ce ne sono; girare felice sul prato di montagna
 look-at-me: Captain Phillips, pirata somalo; ora comando io; prendere il controllo
 malicious-advice-mallard: anatra dalla testa rossa, consigli cattivi; suggerimento perfido; ecco come fregare qualcuno
@@ -253,7 +253,7 @@ no-take-only-throw: cane con la palla in bocca; pretendere due cose incompatibil
 not-okay-rage-face: faccina triste okay; non va bene per niente; mi hai deluso
 nothing-to-do-here: omino col jetpack che vola via; qui non ho niente da fare, me ne vado; fuga da una situazione inutile
 officer-cartman: Cartman poliziotto; rispettate la mia autorità; darsi arie per un potere minuscolo
-oh-is-that-what-were-going-to-do-today: Ross o tizio pelato di Workaholics, litighiamo oggi?; ah, quindi oggi vogliamo discutere; non mi va di litigare
+oh-is-that-what-were-going-to-do-today: Red Forman di That '70s Show; ah, quindi oggi vogliamo litigare?; non mi va di discutere
 oh-my-god-orange: faccia illuminata di arancione; oh mio dio; vista inquietante e inattesa
 okay-truck: camion con la faccia rassegnata; va be', okay; accettare la delusione
 one-does-not-simply: Boromir, Sean Bean nel Signore degli Anelli; non è mica così facile; non si può semplicemente fare una cosa
@@ -268,7 +268,7 @@ patrick-stars-wallet: il portafoglio di Patrick, Man Ray; tutto torna, quindi è
 pawn-stars-best-i-can-do: Rick Harrison di Affari di famiglia; ti do dieci euro, di più non posso; offerta bassissima
 penguin-gang: banda di pinguini; arriva la gang; gruppetto di amici minacciosi
 pepperidge-farm-remembers: vecchietto dei Griffin col cappello di paglia; io me lo ricordo; ricordare i tempi andati in modo inquietante
-perfection: Thanos o attore in tre scene, bene, meglio, perfezione; tre versioni della stessa cosa; perfetto, Magneto
+perfection: Magneto, Michael Fassbender in X-Men; bene, meglio, perfezione; tre versioni della stessa cosa
 permission-bane: Bane di Batman con la maschera; allora hai il mio permesso di morire; dare il permesso solennemente
 persian-cat-room-guardian: gatto persiano di guardia sullo sgabello; da qui non si passa; buttafuori peloso
 philosoraptor: dinosauro pensatore; se ci pensi bene, che paradosso; domanda filosofica assurda
@@ -301,7 +301,7 @@ sarcastic-bear: orso sarcastico; oh poverino, scusami tanto; risposta ironica
 satisfied-seal: foca felice con gli occhi chiusi; soddisfazione per una piccola cosa; appagato
 say-the-line-bart: di' la battuta Bart, Simpson; ripetere il tormentone che tutti aspettano; sempre la solita frase e tutti applaudono
 scared-cat: gatto terrorizzato; che paura; spavento improvviso
-scary-harry: uomo coi capelli chiari che urla; panico, me ne sono accorto ora; terrore
+scary-harry: Harry di Scemo e più scemo che urla, Jeff Daniels; panico, me ne sono accorto ora; terrore
 schrute-facts: Dwight Schrute di The Office; falso, in realtà; correggere gli altri con un fatto
 scooby-doo-mask-reveal: Fred che smaschera il fantasma; ecco chi c'era dietro a tutto; il vero colpevole
 scumbag-brain: cervello stronzo; ripensare alle figuracce prima di dormire; la mia mente mi sabota
@@ -312,7 +312,7 @@ secure-parking: macchina parcheggiata sull'albero; parcheggio impossibile; qui n
 see-nobody-cares: Jurassic Park, Dennis Nedry; visto? non importa a nessuno; sminuire quello che dici
 self-loathing-otter: lontra che mangia l'anguria; mi abbuffo e mi sento in colpa; piacere proibito
 sergeant-hartmann: Full Metal Jacket, palla di lardo; urlare gli ordini; istruttore militare
-seriously-face: faccina Robert Downey seria, sul serio?; stai scherzando spero; incredulità scocciata
+seriously-face: faccina coi baffi scocciata, sul serio?; stai scherzando spero; incredulità
 sexy-railroad-spiderman: Spider-Man sdraiato sui binari in posa; disegnami come una delle tue ragazze francesi; posa sensuale fuori luogo
 shocked-peter-griffin: Peter Griffin stupefatto; non me l'aspettavo; i Griffin bocca aperta
 shrek-cat: il gatto con gli stivali e gli occhioni; ti prego ti prego; fare gli occhi dolci per ottenere qualcosa
@@ -400,7 +400,7 @@ weird-stuff-i-do-potoo: uccello con gli occhi enormi; strane abitudini che ho so
 welcome-to-the-internets: gatto con i laser sul cavallo e l'arcobaleno; benvenuto su internet; follia totale del web
 well-that-escalated-quickly: Ron Burgundy, Anchorman; è sfuggita di mano; litigio nato da niente
 what-a-country: dottor Nick dei Simpson; che paese!; contraddizione assurda dello Stato
-what-are-ya-gonna-do: che ci vuoi fare; situazione senza rimedio; alzare le spalle rassegnati
+what-are-ya-gonna-do: il mostro degli ormoni di Big Mouth; che ci vuoi fare; situazione senza rimedio
 what-color-do-you-want-your-dragon: Babbo Natale e la bambina che vuole un drago; sii realistica; desiderio più impossibile di un drago
 what-if-i-told-you: Matrix; ti rivelo una verità scomoda; pillola rossa
 what-is-this-a-center-for-ants: Derek Zoolander col modellino; è minuscolo; porzione o stanza troppo piccola

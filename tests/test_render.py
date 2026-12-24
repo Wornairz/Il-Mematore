@@ -3,7 +3,7 @@ import io
 import pytest
 from PIL import Image
 
-from mematore.render import RenderError, blank, capacities, render
+from mematore.render import RenderError, _fit, blank, capacities, render
 
 
 def picture(result):
@@ -42,3 +42,11 @@ def test_a_text_up_to_the_declared_capacity_fits_and_a_longer_one_explains(templ
 def test_errors_say_how_to_fix_the_call(templates, layout, texts, message):
     with pytest.raises(RenderError, match=message):
         render(templates[1], layout, texts)
+
+
+def test_a_caption_prefers_fewer_lines_and_never_leaves_a_word_alone(templates):
+    top = templates[0].slots("ttbt")[0]
+    _, lines = _fit("QUANDO SCOPRI CHE LA RIUNIONE POTEVA ESSERE UNA EMAIL", top, (800, 533))
+    assert len(lines) == 2
+    assert min(map(len, lines)) > 0.7 * max(map(len, lines))
+    assert _fit("UNO\nDUE TRE QUATTRO", top, (800, 533))[1] == ["UNO", "DUE TRE QUATTRO"]

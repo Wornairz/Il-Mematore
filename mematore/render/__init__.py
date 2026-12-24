@@ -67,12 +67,28 @@ def _lines_at(text, slot, size, px):
 
 
 def _fit(text, slot, size):
-    """The biggest font size, and the lines, that fit in the slot. None if not even the smallest does."""
+    """The font size and the lines to use in the slot, or None if not even the smallest font fits."""
     lo, hi = _font_range(size)
-    for px in range(hi, lo - 1, -1):
-        if lines := _lines_at(text, slot, size, px):
-            return px, lines
-    return None
+    best = next(((px, lines) for px in range(hi, lo - 1, -1) if (lines := _lines_at(text, slot, size, px))), None)
+    if best and slot.valign != "middle" and len(best[1]) > 1:
+        # Captions sit where faces often are: a slightly smaller font that saves a line covers less.
+        for px in range(best[0] - 1, max(lo, round(best[0] * 0.7)) - 1, -1):
+            lines = _lines_at(text, slot, size, px)
+            if lines and len(lines) < len(best[1]):
+                best = px, lines
+                break
+    return best and (best[0], _balance(text, best[1], _font(best[0])))
+
+
+def _balance(text, lines, font):
+    """Break the text in the same number of lines, but of similar width: no single word left at the end."""
+    if len(lines) < 2 or "\n" in text:
+        return lines
+    lo, hi = max(font.getlength(w) for w in text.split()), max(font.getlength(x) for x in lines)
+    while hi - lo > 2:
+        mid = (lo + hi) / 2
+        lo, hi = (lo, mid) if len(_wrap(text, font, mid)) <= len(lines) else (mid, hi)
+    return _wrap(text, font, hi)
 
 
 def capacity(slot, size):

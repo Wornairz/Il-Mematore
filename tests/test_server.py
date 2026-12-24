@@ -47,3 +47,14 @@ def test_the_client_can_read_what_went_wrong(call):
     assert r.is_error and "takes 2 texts, got 1" in r.content[0].text
     r = call("get_template", slug="nope")
     assert r.is_error and "no template 'nope'" in r.content[0].text
+
+
+def test_the_finished_meme_comes_with_a_view_that_shows_it_in_the_chat():
+    async def go():
+        async with Client(server.mcp) as c:
+            tools = {t.name: t for t in (await c.list_tools()).tools}
+            uri = tools["render_meme"].meta["ui"]["resourceUri"]
+            return (await c.read_resource(uri)).contents[0]
+    page = asyncio.run(go())
+    assert page.mime_type == "text/html;profile=mcp-app"
+    assert "ui/notifications/tool-result" in page.text
